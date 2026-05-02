@@ -12,7 +12,7 @@ export default function CartScreen() {
     }
     const itemsList = items.map(i => `• ${i.name} x${i.qty} = R$ ${(i.price * i.qty).toFixed(2).replace('.', ',')}`).join('\n');
     const msg = `Olá! Gostaria de fazer um pedido:\n\n${itemsList}\n\nTotal: R$ ${totalPrice.toFixed(2).replace('.', ',')}`;
-    Linking.openURL(`https://wa.me/5562999999999?text=${encodeURIComponent(msg)}`);
+    Linking.openURL(`https://wa.me/5562995016916?text=${encodeURIComponent(msg)}`);
   };
 
   if (items.length === 0) {
